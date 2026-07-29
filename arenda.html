@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Аренда башенных кранов — Старый город</title>
+  <meta name="description" content="Аренда башенных и быстромонтируемых кранов в Москве, МО и регионах: доставка, монтаж, крановщик и обслуживание.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="Старый город — на главную">
+        <span class="logo__mark">СГ</span>
+        <span class="logo__text">
+          <span class="logo__title">Старый город</span>
+          <span class="logo__subtitle">Башенные краны</span>
+        </span>
+      </a>
+      <nav class="nav" data-nav aria-label="Основное меню">
+        <a href="arenda.html">Аренда</a>
+        <a href="prodazha.html">Продажа</a>
+        <a href="uslugi.html">Услуги</a>
+        <a href="podbor-krana.html">Подбор</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-phone">
+          <a href="tel:+79105728111">+7 910 572-81-11</a>
+          <span>Будни 10:00–19:00</span>
+        </div>
+        <a class="btn btn--primary header-cta" href="podbor-krana.html">Получить расчёт</a>
+        <button class="menu-toggle" type="button" data-open-menu aria-expanded="false" aria-controls="mobile-drawer" aria-label="Открыть меню"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-overlay" data-drawer-overlay></div>
+  <aside class="drawer" id="mobile-drawer" data-drawer aria-label="Мобильное меню">
+    <div class="drawer__head">
+      <a class="logo" href="index.html"><span class="logo__mark">СГ</span><span class="logo__text"><span class="logo__title">Старый город</span><span class="logo__subtitle">Башенные краны</span></span></a>
+      <button class="drawer__close" type="button" data-close-menu aria-label="Закрыть меню">×</button>
+    </div>
+    <nav data-nav>
+      <a href="arenda.html">Аренда</a>
+      <a href="prodazha.html">Продажа</a>
+      <a href="uslugi.html">Услуги</a>
+      <a href="podbor-krana.html">Подбор крана</a>
+      <a href="o-kompanii.html">О компании</a>
+      <a href="kontakty.html">Контакты</a>
+    </nav>
+    <div class="drawer__footer">
+      <a class="btn btn--primary" href="podbor-krana.html">Получить расчёт</a>
+      <a class="btn btn--outline" href="tel:+79105728111">+7 910 572-81-11</a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a><span aria-hidden="true">/</span><span>Аренда</span>
+        </nav>
+        <h1>Аренда башенных кранов</h1>
+        <p>Аренда с крановщиком, доставкой, монтажом, обслуживанием и вывозом с объекта. Стоимость аренды — по запросу.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <form class="panel" data-filter-form>
+          <div class="filter-grid">
+            <div class="field">
+              <label for="dealType">Тип сделки</label>
+              <select id="dealType" name="dealType">
+                <option value="rent" selected>Аренда</option>
+                <option value="sale">Продажа</option>
+                <option value="">Любой</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="brand">Бренд</label>
+              <select id="brand" name="brand">
+                <option value="">Любой</option>
+                <option value="Potain">Potain</option>
+                <option value="Liebherr">Liebherr</option>
+                <option value="Zoomlion">Zoomlion</option>
+                <option value="Terex">Terex</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="capacity">Грузоподъёмность от, т</label>
+              <select id="capacity" name="capacity">
+                <option value="">Не важно</option>
+                <option value="8">8</option>
+                <option value="10">10</option>
+                <option value="12">12</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="condition">Состояние</label>
+              <select id="condition" name="condition">
+                <option value="">Любое</option>
+                <option value="used">Б/у</option>
+                <option value="new">Новый</option>
+              </select>
+            </div>
+          </div>
+          <div class="filter-actions">
+            <button class="btn btn--primary" type="submit">Применить</button>
+            <button class="btn btn--outline" type="button" data-reset-filters>Сбросить</button>
+          </div>
+        </form>
+
+        <div class="catalog-meta">
+          <div data-catalog-count>Найдено: <strong>—</strong></div>
+          <a class="btn btn--link" href="podbor-krana.html">Нужен индивидуальный подбор</a>
+        </div>
+
+        <div class="crane-grid" data-catalog></div>
+        <p class="note-todo mt-2">TODO: подтвердить полный список арендных моделей и ТТХ</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html"><span class="logo__mark">СГ</span><span class="logo__text"><span class="logo__title">Старый город</span><span class="logo__subtitle">Башенные краны</span></span></a>
+          <p>Аренда и продажа башенных кранов в Москве, МО и регионах России.</p>
+        </div>
+        <div>
+          <h3>Разделы</h3>
+          <div class="footer-links">
+            <a href="arenda.html">Аренда</a>
+            <a href="prodazha.html">Продажа</a>
+            <a href="uslugi.html">Услуги</a>
+            <a href="kontakty.html">Контакты</a>
+          </div>
+        </div>
+        <div class="footer-contacts">
+          <h3>Контакты</h3>
+          <p><a href="tel:+79105728111">+7 910 572-81-11</a></p>
+          <p><a href="mailto:mail@rnsst.ru">mail@rnsst.ru</a></p>
+          <p>г. Москва, ул. Подольских Курсантов, 34, стр. 2</p>
+        </div>
+        <div>
+          <h3>Документы</h3>
+          <div class="footer-links">
+            <a href="politika-konfidencialnosti.html">Политика конфиденциальности</a>
+            <a href="https://vk.ru/staryjgorod62" target="_blank" rel="noopener noreferrer">VK</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© Старый город</span></div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="btn btn--outline" href="tel:+79105728111">Позвонить</a>
+    <a class="btn btn--primary" href="podbor-krana.html">Оставить заявку</a>
+  </div>
+
+  <script>
+    // Предзаполняем фильтр аренды из URL и фиксируем deal=rent
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      if (!params.get("deal")) {
+        params.set("deal", "rent");
+        history.replaceState({}, "", "?" + params.toString());
+      }
+    })();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="data/cranes.js"></script>
+  <script src="js/target-cursor.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

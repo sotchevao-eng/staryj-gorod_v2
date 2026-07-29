@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Старый город</title>
+  <meta name="description" content="Телефоны, e-mail, адрес и режим работы компании «Старый город» в Москве.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html"><span class="logo__mark">СГ</span><span class="logo__text"><span class="logo__title">Старый город</span><span class="logo__subtitle">Башенные краны</span></span></a>
+      <nav class="nav" data-nav>
+        <a href="arenda.html">Аренда</a>
+        <a href="prodazha.html">Продажа</a>
+        <a href="uslugi.html">Услуги</a>
+        <a href="podbor-krana.html">Подбор</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-phone"><a href="tel:+79105728111">+7 910 572-81-11</a><span>Будни 10:00–19:00</span></div>
+        <a class="btn btn--primary header-cta" href="podbor-krana.html">Получить расчёт</a>
+        <button class="menu-toggle" type="button" data-open-menu aria-label="Открыть меню"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="drawer-overlay" data-drawer-overlay></div>
+  <aside class="drawer" data-drawer>
+    <div class="drawer__head">
+      <a class="logo" href="index.html"><span class="logo__mark">СГ</span><span class="logo__text"><span class="logo__title">Старый город</span><span class="logo__subtitle">Башенные краны</span></span></a>
+      <button class="drawer__close" type="button" data-close-menu aria-label="Закрыть">×</button>
+    </div>
+    <nav data-nav>
+      <a href="arenda.html">Аренда</a><a href="prodazha.html">Продажа</a><a href="uslugi.html">Услуги</a>
+      <a href="podbor-krana.html">Подбор</a><a href="o-kompanii.html">О компании</a><a href="kontakty.html">Контакты</a>
+    </nav>
+  </aside>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span>Контакты</span></nav>
+        <h1>Контакты</h1>
+        <p>Свяжитесь с нами для расчёта аренды или продажи башенного крана.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contacts-grid">
+          <div class="contact-card">
+            <h3>Телефоны</h3>
+            <p><a href="tel:+79105728111">+7 910 572-81-11</a></p>
+            <p><a href="tel:+74956479687">+7 495 647-96-87</a></p>
+            <p><a href="tel:+79911233723">+7 991 123-37-23</a></p>
+          </div>
+          <div class="contact-card">
+            <h3>E-mail и VK</h3>
+            <p><a href="mailto:mail@rnsst.ru">mail@rnsst.ru</a></p>
+            <p><a href="https://vk.ru/staryjgorod62" target="_blank" rel="noopener noreferrer">vk.ru/staryjgorod62</a></p>
+          </div>
+          <div class="contact-card">
+            <h3>Адрес</h3>
+            <p>г. Москва, ул. Подольских Курсантов, 34, стр. 2, 117546</p>
+          </div>
+          <div class="contact-card">
+            <h3>Режим работы</h3>
+            <p>Будни: 10:00–19:00</p>
+            <p>Выходные: 12:00–19:00</p>
+          </div>
+        </div>
+
+        <div class="map-placeholder mt-2">
+          <div>
+            <strong>Карта</strong>
+            <p>Яндекс Карта будет подключена после подтверждения точки на карте.</p>
+            <span class="note-todo">TODO: подтвердить координаты и встроить карту</span>
+          </div>
+        </div>
+
+        <div class="lead-layout mt-2">
+          <div>
+            <h2 style="font-size:1.5rem;font-weight:800;margin-bottom:.75rem">Быстрая заявка</h2>
+            <p style="color:var(--text-muted)">Оставьте контакты — перезвоним в рабочее время.</p>
+          </div>
+          <form class="panel lead-form" data-lead-form novalidate>
+            <div class="form-success">Заявка принята для демонстрации.</div>
+            <div class="form-row form-row--2">
+              <div class="field">
+                <label for="name">Имя *</label>
+                <input id="name" name="name" required>
+                <span class="field__error">Укажите имя</span>
+              </div>
+              <div class="field">
+                <label for="phone">Телефон *</label>
+                <input id="phone" name="phone" type="tel" required placeholder="+7 ___ ___-__-__">
+                <span class="field__error">Укажите телефон</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="comment">Комментарий</label>
+              <textarea id="comment" name="comment"></textarea>
+            </div>
+            <label class="checkbox">
+              <input type="checkbox" name="consent" required>
+              <span>Согласен на <a href="soglasie-na-obrabotku-personalnyh-dannyh.html">обработку персональных данных</a>.</span>
+            </label>
+            <button class="btn btn--primary" type="submit">Отправить</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin:0;border:0;padding:0"><span>© Старый город</span></div>
+    </div>
+  </footer>
+  <div class="mobile-bar">
+    <a class="btn btn--outline" href="tel:+79105728111">Позвонить</a>
+    <a class="btn btn--primary" href="podbor-krana.html">Оставить заявку</a>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="data/cranes.js"></script>
+  <script src="js/target-cursor.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

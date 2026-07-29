@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Карточка крана — Старый город</title>
+  <meta name="description" content="Характеристики и запрос коммерческого предложения на башенный кран.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="Старый город — на главную">
+        <span class="logo__mark">СГ</span>
+        <span class="logo__text">
+          <span class="logo__title">Старый город</span>
+          <span class="logo__subtitle">Башенные краны</span>
+        </span>
+      </a>
+      <nav class="nav" data-nav aria-label="Основное меню">
+        <a href="arenda.html">Аренда</a>
+        <a href="prodazha.html">Продажа</a>
+        <a href="uslugi.html">Услуги</a>
+        <a href="podbor-krana.html">Подбор</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-phone">
+          <a href="tel:+79105728111">+7 910 572-81-11</a>
+          <span>Будни 10:00–19:00</span>
+        </div>
+        <a class="btn btn--primary header-cta" href="podbor-krana.html">Получить расчёт</a>
+        <button class="menu-toggle" type="button" data-open-menu aria-expanded="false" aria-controls="mobile-drawer" aria-label="Открыть меню"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-overlay" data-drawer-overlay></div>
+  <aside class="drawer" id="mobile-drawer" data-drawer aria-label="Мобильное меню">
+    <div class="drawer__head">
+      <a class="logo" href="index.html"><span class="logo__mark">СГ</span><span class="logo__text"><span class="logo__title">Старый город</span><span class="logo__subtitle">Башенные краны</span></span></a>
+      <button class="drawer__close" type="button" data-close-menu aria-label="Закрыть меню">×</button>
+    </div>
+    <nav data-nav>
+      <a href="arenda.html">Аренда</a>
+      <a href="prodazha.html">Продажа</a>
+      <a href="uslugi.html">Услуги</a>
+      <a href="podbor-krana.html">Подбор крана</a>
+      <a href="o-kompanii.html">О компании</a>
+      <a href="kontakty.html">Контакты</a>
+    </nav>
+    <div class="drawer__footer">
+      <a class="btn btn--primary" href="podbor-krana.html">Получить расчёт</a>
+      <a class="btn btn--outline" href="tel:+79105728111">+7 910 572-81-11</a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a><span aria-hidden="true">/</span>
+          <a href="prodazha.html">Каталог</a><span aria-hidden="true">/</span>
+          <span>Карточка модели</span>
+        </nav>
+        <h1>Карточка башенного крана</h1>
+        <p>Характеристики и запрос коммерческого предложения.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" data-crane-detail></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border:0;padding-top:0">
+        <span>© Старый город</span>
+        <a href="kontakty.html">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="btn btn--outline" href="tel:+79105728111">Позвонить</a>
+    <a class="btn btn--primary" href="podbor-krana.html">Оставить заявку</a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="data/cranes.js"></script>
+  <script src="js/target-cursor.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
