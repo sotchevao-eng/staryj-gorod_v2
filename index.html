@@ -196,16 +196,31 @@
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="section-heading">
-          <div class="section-heading__eyebrow">Каталог</div>
-          <h2>Популярные модели</h2>
-          <p>Подборка моделей для аренды и продажи. Цены продажи — по данным публичного каталога.</p>
-        </div>
-        <div class="crane-grid" data-featured-cranes data-limit="8"></div>
-        <div class="section-cta">
-          <a class="btn btn--secondary" href="prodazha.html">Весь каталог продажи</a>
+    <section class="circular-gallery-section section--dark" id="popular-models" aria-labelledby="popular-models-title">
+      <div class="circular-gallery-track">
+        <div class="circular-gallery-sticky">
+          <div class="circular-gallery-heading container">
+            <div class="section-heading section-heading--center">
+              <div class="section-heading__eyebrow">Каталог</div>
+              <h2 id="popular-models-title">Популярные модели</h2>
+              <p>Прокрутите раздел, чтобы вращать галерею. Подборка для аренды и продажи — цены продажи по публичному каталогу.</p>
+            </div>
+          </div>
+          <div
+            class="circular-gallery"
+            data-featured-cranes
+            data-limit="8"
+            data-gallery="circular"
+            role="region"
+            aria-label="Круговая галерея популярных моделей"
+          ></div>
+          <div class="circular-gallery-footer container">
+            <p class="circular-gallery-hint" aria-hidden="true">Scroll / drag · вращение</p>
+            <div class="section-cta">
+              <a class="btn btn--primary" href="prodazha.html">Весь каталог продажи</a>
+              <a class="btn btn--outline-light" href="arenda.html">Каталог аренды</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -370,15 +385,81 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="reviews">
       <div class="container">
-        <div class="section-heading">
-          <div class="section-heading__eyebrow">Отзывы</div>
-          <h2>Проверяемые отзывы</h2>
-          <p>На сайте публикуем только подтверждённые заказчиком отзывы.</p>
+        <div class="section-heading section-heading--split" data-reveal>
+          <div>
+            <div class="section-heading__eyebrow">Отзывы</div>
+            <h2>Что говорят заказчики</h2>
+            <p>Публикуем только проверяемые отзывы с согласия клиента. Карточки готовы к наполнению подтверждёнными цитатами.</p>
+          </div>
+          <div class="section-heading__sheet">Лист 04 / Reviews</div>
         </div>
-        <div class="reviews-note">
-          <p>Актуальные отзывы и примеры работы смотрите в официальном сообществе VK. Вымышленные отзывы на сайт не добавляем.</p>
+
+        <div class="reviews-grid">
+          <article class="review-card" data-reveal data-reveal-delay="1">
+            <div class="review-card__quote" aria-hidden="true">
+              <svg width="44" height="40" viewBox="0 0 44 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M33.172 5.469q2.555 0 4.547 1.547a7.4 7.4 0 0 1 2.695 4.007q.47 1.711.469 3.61 0 2.883-1.125 5.86a22.8 22.8 0 0 1-3.094 5.577 33 33 0 0 1-4.57 4.922A35 35 0 0 1 26.539 35l-3.398-3.398q5.296-4.243 7.218-6.563 1.946-2.32 2.016-4.617-2.86-.329-4.781-2.461-1.923-2.133-1.922-4.992 0-3.117 2.18-5.297 2.202-2.203 5.32-2.203m-20.625 0q2.555 0 4.547 1.547a7.4 7.4 0 0 1 2.695 4.007q.47 1.711.469 3.61 0 2.883-1.125 5.86a22.8 22.8 0 0 1-3.094 5.577 33 33 0 0 1-4.57 4.922A35 35 0 0 1 5.914 35l-3.398-3.398q5.296-4.243 7.218-6.563 1.946-2.32 2.016-4.617-2.86-.329-4.781-2.461-1.922-2.133-1.922-4.992 0-3.117 2.18-5.297 2.202-2.203 5.32-2.203" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="review-card__stars" aria-label="Оценка 5 из 5">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <p class="review-card__text">Текст отзыва о подборе и аренде крана появится здесь после подтверждения заказчиком.</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">СК</div>
+              <div>
+                <strong>Строительная компания</strong>
+                <span>Аренда · Москва</span>
+              </div>
+            </div>
+            <span class="note-todo">TODO: подтвердить отзыв</span>
+          </article>
+
+          <article class="review-card" data-reveal data-reveal-delay="2">
+            <div class="review-card__quote" aria-hidden="true">
+              <svg width="44" height="40" viewBox="0 0 44 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M33.172 5.469q2.555 0 4.547 1.547a7.4 7.4 0 0 1 2.695 4.007q.47 1.711.469 3.61 0 2.883-1.125 5.86a22.8 22.8 0 0 1-3.094 5.577 33 33 0 0 1-4.57 4.922A35 35 0 0 1 26.539 35l-3.398-3.398q5.296-4.243 7.218-6.563 1.946-2.32 2.016-4.617-2.86-.329-4.781-2.461-1.923-2.133-1.922-4.992 0-3.117 2.18-5.297 2.202-2.203 5.32-2.203m-20.625 0q2.555 0 4.547 1.547a7.4 7.4 0 0 1 2.695 4.007q.47 1.711.469 3.61 0 2.883-1.125 5.86a22.8 22.8 0 0 1-3.094 5.577 33 33 0 0 1-4.57 4.922A35 35 0 0 1 5.914 35l-3.398-3.398q5.296-4.243 7.218-6.563 1.946-2.32 2.016-4.617-2.86-.329-4.781-2.461-1.922-2.133-1.922-4.992 0-3.117 2.18-5.297 2.202-2.203 5.32-2.203" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="review-card__stars" aria-label="Оценка 5 из 5">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <p class="review-card__text">Цитата о доставке, монтаже и сопровождении на объекте — после передачи материалов с правом публикации.</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">ЗК</div>
+              <div>
+                <strong>Застройщик ЖК</strong>
+                <span>Аренда · Московская область</span>
+              </div>
+            </div>
+            <span class="note-todo">TODO: подтвердить отзыв</span>
+          </article>
+
+          <article class="review-card" data-reveal data-reveal-delay="3">
+            <div class="review-card__quote" aria-hidden="true">
+              <svg width="44" height="40" viewBox="0 0 44 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M33.172 5.469q2.555 0 4.547 1.547a7.4 7.4 0 0 1 2.695 4.007q.47 1.711.469 3.61 0 2.883-1.125 5.86a22.8 22.8 0 0 1-3.094 5.577 33 33 0 0 1-4.57 4.922A35 35 0 0 1 26.539 35l-3.398-3.398q5.296-4.243 7.218-6.563 1.946-2.32 2.016-4.617-2.86-.329-4.781-2.461-1.923-2.133-1.922-4.992 0-3.117 2.18-5.297 2.202-2.203 5.32-2.203m-20.625 0q2.555 0 4.547 1.547a7.4 7.4 0 0 1 2.695 4.007q.47 1.711.469 3.61 0 2.883-1.125 5.86a22.8 22.8 0 0 1-3.094 5.577 33 33 0 0 1-4.57 4.922A35 35 0 0 1 5.914 35l-3.398-3.398q5.296-4.243 7.218-6.563 1.946-2.32 2.016-4.617-2.86-.329-4.781-2.461-1.922-2.133-1.922-4.992 0-3.117 2.18-5.297 2.202-2.203 5.32-2.203" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="review-card__stars" aria-label="Оценка 5 из 5">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <p class="review-card__text">Отзыв о покупке или подборе б/у крана опубликуем после согласования формулировок с заказчиком.</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">ПО</div>
+              <div>
+                <strong>Подрядная организация</strong>
+                <span>Продажа · Регионы РФ</span>
+              </div>
+            </div>
+            <span class="note-todo">TODO: подтвердить отзыв</span>
+          </article>
+        </div>
+
+        <div class="reviews-note" data-reveal>
+          <p>Актуальные отзывы и примеры работы уже есть в официальном сообществе VK. Вымышленные цитаты на сайт не добавляем.</p>
           <a class="btn btn--secondary vk-link" href="https://vk.ru/staryjgorod62" target="_blank" rel="noopener noreferrer">Открыть сообщество VK</a>
         </div>
       </div>
@@ -522,6 +603,7 @@
   </script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script src="data/cranes.js"></script>
+  <script src="js/circular-gallery.js"></script>
   <script src="js/text-type.js"></script>
   <script src="js/target-cursor.js"></script>
   <script src="js/main.js"></script>

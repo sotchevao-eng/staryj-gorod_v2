@@ -11,7 +11,7 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="logo" href="index.html" aria-label="Старый город — на главную">
-        <span class="logo__mark">СГ</span>
+        <img class="logo__img" src="images/logo-stary-gorod.png" alt="Старый город" width="48" height="48">
         <span class="logo__text">
           <span class="logo__title">Старый город</span>
           <span class="logo__subtitle">Башенные краны</span>
@@ -39,7 +39,7 @@
   <div class="drawer-overlay" data-drawer-overlay></div>
   <aside class="drawer" id="mobile-drawer" data-drawer aria-label="Мобильное меню">
     <div class="drawer__head">
-      <a class="logo" href="index.html"><span class="logo__mark">СГ</span><span class="logo__text"><span class="logo__title">Старый город</span><span class="logo__subtitle">Башенные краны</span></span></a>
+      <a class="logo" href="index.html"><img class="logo__img" src="images/logo-stary-gorod.png" alt="Старый город" width="48" height="48"><span class="logo__text"><span class="logo__title">Старый город</span><span class="logo__subtitle">Башенные краны</span></span></a>
       <button class="drawer__close" type="button" data-close-menu aria-label="Закрыть меню">×</button>
     </div>
     <nav data-nav>
@@ -93,6 +93,7 @@
               <label for="capacity">Грузоподъёмность от, т</label>
               <select id="capacity" name="capacity">
                 <option value="">Не важно</option>
+                <option value="4">4</option>
                 <option value="8">8</option>
                 <option value="10">10</option>
                 <option value="12">12</option>
@@ -118,8 +119,8 @@
           <a class="btn btn--link" href="podbor-krana.html">Нужен индивидуальный подбор</a>
         </div>
 
-        <div class="crane-grid" data-catalog></div>
-        <p class="note-todo mt-2">TODO: подтвердить полный список арендных моделей и ТТХ</p>
+        <div class="crane-grid product-grid" data-catalog data-card-style="product"></div>
+        <p class="note-todo mt-2">TODO: подтвердить полный список арендных моделей, ТТХ и фото</p>
       </div>
     </section>
   </main>
@@ -128,7 +129,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a class="logo" href="index.html"><span class="logo__mark">СГ</span><span class="logo__text"><span class="logo__title">Старый город</span><span class="logo__subtitle">Башенные краны</span></span></a>
+          <a class="logo" href="index.html"><img class="logo__img" src="images/logo-stary-gorod.png" alt="Старый город" width="48" height="48"><span class="logo__text"><span class="logo__title">Старый город</span><span class="logo__subtitle">Башенные краны</span></span></a>
           <p>Аренда и продажа башенных кранов в Москве, МО и регионах России.</p>
         </div>
         <div>
